@@ -1,0 +1,16 @@
+kode_mk,nama_mk,semester_kurikulum,rumpun,peminatan_pilihan,sks,sumber
+MK08,Matematika Diskrit,3,KCV,,3,kurikulum_obe_uho_2023
+MK17,Pemrograman Web,3,RPL,,3,kurikulum_uho_2023_2024
+MK18,Analisis dan Desain Perangkat Lunak,3,RPL,,3,kurikulum_uho_2023_2024
+MK20,Kecerdasan Buatan,3,KCV,,3,kurikulum_uho_2023_2024
+MK21,Interaksi Manusia dan Komputer,3,RPL,,3,kurikulum_uho_2023_2024
+MK22,Jaringan Komputer,3,KBJ,,3,kurikulum_uho_2023_2024
+MK23,Pemrograman Berorientasi Objek,3,RPL,,3,kurikulum_uho_2023_2024
+EEA64045,Analisis Jejaring Sosial,4,KBJ,,2,kurikulum_obe_uho_2023
+MK24,Struktur Data,4,RPL,,3,kurikulum_uho_2023_2024
+MK25,Rekayasa Perangkat Lunak,4,RPL,,3,kurikulum_uho_2023_2024
+MK26,Pembelajaran Mesin,4,KCV,,3,kurikulum_uho_2023_2024
+MK27,Metode Numerik,4,KCV,,2,kurikulum_uho_2023_2024
+MK28,Cloud Computing,4,KBJ,,3,kurikulum_uho_2023_2024
+MK29,Keamanan Data dan Informasi (Cyber Security),4,KBJ,,3,kurikulum_uho_2023_2024
+MK30,Sistem Paralel dan Terdistribusi,4,KBJ,,3,kurikulum_uho_2023_2024

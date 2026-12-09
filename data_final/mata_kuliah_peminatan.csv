@@ -1,0 +1,22 @@
+kode_mk,nama_mk,semester,sks,peminatan
+EEA65052,Data Science,5,3,KCV
+EEA65058,Pengolahan Citra Digital,5,3,KCV
+EEA65059,Sistem Pakar,5,3,KCV
+EEA65053,Desain dan Manajemen Jaringan,5,3,KBJ
+EEA65054,Jaringan Nirkabel,5,3,KBJ
+EEA65056,Pemrograman Jaringan,5,3,KBJ
+EEA65050,Arsitektur Perangkat Lunak,5,3,RPL
+EEA65060,Sistem Penunjang Keputusan,5,3,RPL
+EEA65057,Pemrograman Perangkat Mobile,5,3,RPL
+EEA66074,Sistem Informasi Geografis,6,3,RPL
+EEA66078,Verifikasi dan Validasi Perangkat Lunak,6,3,RPL
+EEA66075,Sistem Media Interaktif,6,3,RPL
+EEA66079,Wireless Sensor Network,6,3,KBJ
+EEA66071,Forensik Digital,6,3,KBJ
+EEA66072,Mikrokontroller,6,3,KBJ
+EEA66070,Deep Learning,6,3,KCV
+EEA66076,Sistem Temu Kembali Informasi,6,3,KCV
+EEA66073,Pattern Recognition,6,3,KCV
+EEA67085,Rekayasa Perangkat Lunak Berbasis Objek,7,3,RPL
+EEA67081,Komputer Visi,7,3,KCV
+EEA67080,Internet of Things,7,3,KBJ
